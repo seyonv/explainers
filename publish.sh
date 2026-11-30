@@ -38,6 +38,7 @@ else
   node sync-papers.mjs || echo "papers: sync failed, publishing without paper changes"
   node study-build.mjs
   node course-nav.mjs
+  node progress-gate.mjs
   node build-hub.mjs
 fi
 git add -A -- "${paths[@]}"
